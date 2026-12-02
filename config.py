@@ -1,0 +1,59 @@
+﻿from pathlib import Path
+import os
+
+if os.name == 'nt':
+    PASTA_DADOS = Path(os.environ.get('LOCALAPPDATA', Path.home() / 'AppData' / 'Local')) / 'OceanCode'
+else:
+    PASTA_DADOS = Path(os.environ.get('XDG_DATA_HOME', Path.home() / '.local' / 'share')) / 'OceanCode'
+CAMINHO_BANCO = PASTA_DADOS / 'progresso.sqlite3'
+
+LARGURA, ALTURA = 1280, 720
+FPS = 60
+TITULO = 'OceanCode — Expedição Oceânica'
+BRANCO = (248, 252, 255)
+AZUL = (160, 209, 229)
+AZUL_ESCURO = (35, 75, 101)
+AMARELO = (249, 222, 140)
+AMARELO_HOVER = (255, 234, 171)
+AMARELO_PRESSIONADO = (229, 197, 111)
+CINZA = (188, 202, 211)
+SUAVE = (218, 237, 245)
+BORDA = (115, 166, 191)
+COR_REPETICAO = (245, 180, 92)
+COR_REPETICAO_SELECIONADA = (225, 157, 73)
+BORDA_REPETICAO = (165, 102, 41)
+RAIO = 16
+NOME_FONTE = 'segoeui'
+PASTA_FONTES = Path(__file__).parent / 'assets/fonts'
+FONTE_MEDIA = PASTA_FONTES / 'Fredoka-Medium.ttf'
+FONTE_SEMIBOLD = PASTA_FONTES / 'Fredoka-SemiBold.ttf'
+FONTE_BOLD = PASTA_FONTES / 'Fredoka-Bold.ttf'
+FONTE_PEQUENA, FONTE_CORPO, FONTE_CABECALHO, FONTE_TITULO = 18, 24, 34, 72
+RETANGULO_TABULEIRO = (48, 116, 640, 384)
+COLUNAS, LINHAS = 8, 6
+INTERVALO_COMANDOS = 0.38
+PAUSA_RESULTADO_MS = 1000
+META_XP = 100
+RETANGULO_PAINEL_COMANDOS = (48, 520, 640, 122)
+RETANGULO_PROGRAMACAO = (716, 116, 516, 526)
+RETANGULO_CONTEUDO_PROGRAMA = (732, 168, 484, 408)
+RETANGULO_EXECUTAR = (740, 588, 228, 40)
+RETANGULO_LIMPAR = (984, 588, 228, 40)
+RETANGULO_VOLTAR = (32, 24, 68, 48)
+RETANGULO_HUD = (948, 15, 300, 70)
+RETANGULO_AUDIO = (1170, 646, 64, 64)
+PASTA_IMAGENS = Path(__file__).parent / 'assets/images'
+IMAGEM_FUNDO = PASTA_IMAGENS / 'tabuleiro_oceano.png'
+IMAGEM_LOGO = PASTA_IMAGENS / 'logo.png'
+IMAGEM_ICONE = PASTA_IMAGENS / 'icone.png'
+IMAGEM_MISSIL = PASTA_IMAGENS / 'missil.png'
+IMAGEM_MONSTRO = PASTA_IMAGENS / 'monstro.png'
+IMAGEM_REPETIR = PASTA_IMAGENS / 'repetir.png'
+IMAGEM_CADEADO = PASTA_IMAGENS / 'cadeado.png'
+TAMANHO_MAXIMO_LOGO = (1920, 560)
+CENTRO_LOGO = (LARGURA // 2, 205)
+PASTA_AUDIO = Path(__file__).parent / 'assets/audio'
+SOM_CLIQUE = PASTA_AUDIO / 'hard pop.wav'
+MUSICA_FUNDO = PASTA_AUDIO / 'turning_pages-bio-luminescence-601591.mp3'
+VOLUME_CLIQUE = 0.5
+VOLUME_MUSICA = 0.25
